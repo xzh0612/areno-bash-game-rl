@@ -1,0 +1,35 @@
+{
+  "n": 48,
+  "mean_reward": 0.6448,
+  "solved_frac": 0.3333,
+  "legal_frac": 1.0,
+  "by_m": {
+    "2": {
+      "n": 8,
+      "mean_reward": 0.5,
+      "solved_frac": 0.375
+    },
+    "3": {
+      "n": 10,
+      "mean_reward": 0.6667,
+      "solved_frac": 0.4
+    },
+    "4": {
+      "n": 9,
+      "mean_reward": 0.5833,
+      "solved_frac": 0.3333
+    },
+    "5": {
+      "n": 10,
+      "mean_reward": 0.72,
+      "solved_frac": 0.2
+    },
+    "6": {
+      "n": 11,
+      "mean_reward": 0.7121,
+      "solved_frac": 0.3636
+    }
+  },
+  "eval_seed": 7,
+  "temperature": 1.0
+}

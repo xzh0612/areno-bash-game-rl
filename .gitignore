@@ -1,0 +1,14 @@
+# 环境与依赖
+.venv/
+__pycache__/
+*.pyc
+
+# 大模型权重与训练中间产物（体积大，不入库）
+*.safetensors
+checkpoints/
+bash-game-ckpt/
+bash-game-metrics*/
+bash-game-smoke/
+
+# 系统文件
+.DS_Store
